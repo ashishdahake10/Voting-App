@@ -18,8 +18,8 @@ variables:
   dockerfilePath: '$(Build.SourcesDirectory)/result/Dockerfile'
   tag: '$(Build.BuildId)'
 
-  pool:
-   name: 'my-pool'
+pool:
+ name: 'my-pool'
 
 stages:
 - stage: Build
